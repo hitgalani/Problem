@@ -1,0 +1,424 @@
+{
+  "tables": {
+    "1": [
+      {
+        "multiplier": 1,
+        "answer": 1
+      },
+      {
+        "multiplier": 2,
+        "answer": 2
+      },
+      {
+        "multiplier": 3,
+        "answer": 3
+      },
+      {
+        "multiplier": 4,
+        "answer": 4
+      },
+      {
+        "multiplier": 5,
+        "answer": 5
+      },
+      {
+        "multiplier": 6,
+        "answer": 6
+      },
+      {
+        "multiplier": 7,
+        "answer": 7
+      },
+      {
+        "multiplier": 8,
+        "answer": 8
+      },
+      {
+        "multiplier": 9,
+        "answer": 9
+      },
+      {
+        "multiplier": 10,
+        "answer": 10
+      }
+    ],
+    "2": [
+      {
+        "multiplier": 1,
+        "answer": 2
+      },
+      {
+        "multiplier": 2,
+        "answer": 4
+      },
+      {
+        "multiplier": 3,
+        "answer": 6
+      },
+      {
+        "multiplier": 4,
+        "answer": 8
+      },
+      {
+        "multiplier": 5,
+        "answer": 10
+      },
+      {
+        "multiplier": 6,
+        "answer": 12
+      },
+      {
+        "multiplier": 7,
+        "answer": 14
+      },
+      {
+        "multiplier": 8,
+        "answer": 16
+      },
+      {
+        "multiplier": 9,
+        "answer": 18
+      },
+      {
+        "multiplier": 10,
+        "answer": 20
+      }
+    ],
+    "3": [
+      {
+        "multiplier": 1,
+        "answer": 3
+      },
+      {
+        "multiplier": 2,
+        "answer": 6
+      },
+      {
+        "multiplier": 3,
+        "answer": 9
+      },
+      {
+        "multiplier": 4,
+        "answer": 12
+      },
+      {
+        "multiplier": 5,
+        "answer": 15
+      },
+      {
+        "multiplier": 6,
+        "answer": 18
+      },
+      {
+        "multiplier": 7,
+        "answer": 21
+      },
+      {
+        "multiplier": 8,
+        "answer": 24
+      },
+      {
+        "multiplier": 9,
+        "answer": 27
+      },
+      {
+        "multiplier": 10,
+        "answer": 30
+      }
+    ],
+    "4": [
+      {
+        "multiplier": 1,
+        "answer": 4
+      },
+      {
+        "multiplier": 2,
+        "answer": 8
+      },
+      {
+        "multiplier": 3,
+        "answer": 12
+      },
+      {
+        "multiplier": 4,
+        "answer": 16
+      },
+      {
+        "multiplier": 5,
+        "answer": 20
+      },
+      {
+        "multiplier": 6,
+        "answer": 24
+      },
+      {
+        "multiplier": 7,
+        "answer": 28
+      },
+      {
+        "multiplier": 8,
+        "answer": 32
+      },
+      {
+        "multiplier": 9,
+        "answer": 36
+      },
+      {
+        "multiplier": 10,
+        "answer": 40
+      }
+    ],
+    "5": [
+      {
+        "multiplier": 1,
+        "answer": 5
+      },
+      {
+        "multiplier": 2,
+        "answer": 10
+      },
+      {
+        "multiplier": 3,
+        "answer": 15
+      },
+      {
+        "multiplier": 4,
+        "answer": 20
+      },
+      {
+        "multiplier": 5,
+        "answer": 25
+      },
+      {
+        "multiplier": 6,
+        "answer": 30
+      },
+      {
+        "multiplier": 7,
+        "answer": 35
+      },
+      {
+        "multiplier": 8,
+        "answer": 40
+      },
+      {
+        "multiplier": 9,
+        "answer": 45
+      },
+      {
+        "multiplier": 10,
+        "answer": 50
+      }
+    ],
+    "6": [
+      {
+        "multiplier": 1,
+        "answer": 6
+      },
+      {
+        "multiplier": 2,
+        "answer": 12
+      },
+      {
+        "multiplier": 3,
+        "answer": 18
+      },
+      {
+        "multiplier": 4,
+        "answer": 24
+      },
+      {
+        "multiplier": 5,
+        "answer": 30
+      },
+      {
+        "multiplier": 6,
+        "answer": 36
+      },
+      {
+        "multiplier": 7,
+        "answer": 42
+      },
+      {
+        "multiplier": 8,
+        "answer": 48
+      },
+      {
+        "multiplier": 9,
+        "answer": 54
+      },
+      {
+        "multiplier": 10,
+        "answer": 60
+      }
+    ],
+    "7": [
+      {
+        "multiplier": 1,
+        "answer": 7
+      },
+      {
+        "multiplier": 2,
+        "answer": 14
+      },
+      {
+        "multiplier": 3,
+        "answer": 21
+      },
+      {
+        "multiplier": 4,
+        "answer": 28
+      },
+      {
+        "multiplier": 5,
+        "answer": 35
+      },
+      {
+        "multiplier": 6,
+        "answer": 42
+      },
+      {
+        "multiplier": 7,
+        "answer": 49
+      },
+      {
+        "multiplier": 8,
+        "answer": 56
+      },
+      {
+        "multiplier": 9,
+        "answer": 63
+      },
+      {
+        "multiplier": 10,
+        "answer": 70
+      }
+    ],
+    "8": [
+      {
+        "multiplier": 1,
+        "answer": 8
+      },
+      {
+        "multiplier": 2,
+        "answer": 16
+      },
+      {
+        "multiplier": 3,
+        "answer": 24
+      },
+      {
+        "multiplier": 4,
+        "answer": 32
+      },
+      {
+        "multiplier": 5,
+        "answer": 40
+      },
+      {
+        "multiplier": 6,
+        "answer": 48
+      },
+      {
+        "multiplier": 7,
+        "answer": 56
+      },
+      {
+        "multiplier": 8,
+        "answer": 64
+      },
+      {
+        "multiplier": 9,
+        "answer": 72
+      },
+      {
+        "multiplier": 10,
+        "answer": 80
+      }
+    ],
+    "9": [
+      {
+        "multiplier": 1,
+        "answer": 9
+      },
+      {
+        "multiplier": 2,
+        "answer": 18
+      },
+      {
+        "multiplier": 3,
+        "answer": 27
+      },
+      {
+        "multiplier": 4,
+        "answer": 36
+      },
+      {
+        "multiplier": 5,
+        "answer": 45
+      },
+      {
+        "multiplier": 6,
+        "answer": 54
+      },
+      {
+        "multiplier": 7,
+        "answer": 63
+      },
+      {
+        "multiplier": 8,
+        "answer": 72
+      },
+      {
+        "multiplier": 9,
+        "answer": 81
+      },
+      {
+        "multiplier": 10,
+        "answer": 90
+      }
+    ],
+    "10": [
+      {
+        "multiplier": 1,
+        "answer": 10
+      },
+      {
+        "multiplier": 2,
+        "answer": 20
+      },
+      {
+        "multiplier": 3,
+        "answer": 30
+      },
+      {
+        "multiplier": 4,
+        "answer": 40
+      },
+      {
+        "multiplier": 5,
+        "answer": 50
+      },
+      {
+        "multiplier": 6,
+        "answer": 60
+      },
+      {
+        "multiplier": 7,
+        "answer": 70
+      },
+      {
+        "multiplier": 8,
+        "answer": 80
+      },
+      {
+        "multiplier": 9,
+        "answer": 90
+      },
+      {
+        "multiplier": 10,
+        "answer": 100
+      }
+    ]
+  }
+}
